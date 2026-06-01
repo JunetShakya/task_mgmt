@@ -1,3 +1,4 @@
+
 # Task Management API
 
 A production-ready REST API for managing users, tasks, and role-based access control — built with **FastAPI**, **PostgreSQL**, **SQLAlchemy (async)**, **Alembic**, and **JWT authentication**.
@@ -459,3 +460,4 @@ pytest --cov=app --cov-report=term-missing
 - **Email verification:** Not implemented.
 - **SQLite in tests:** The test suite uses SQLite instead of Postgres for zero-dependency CI. The production-specific `taskstatus` PostgreSQL enum is handled via a string column in SQLite automatically by SQLAlchemy.
 - **Pagination on `/users`:** Implemented in-memory (fetch all, slice). For very large user tables, switch to DB-level `LIMIT/OFFSET` (see `utils/pagination.py`).
+
